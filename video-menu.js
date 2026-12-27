@@ -10,7 +10,7 @@
   const heading=document.createElement('h2');heading.textContent='🎬 Video Overview';
   const description=document.createElement('p');description.textContent='Watch the NotebookLM explanation and revise the topic at your own pace.';
   const info=document.createElement('p');info.className='muted';info.textContent=(videos.length===1?'1 video available':videos.length+' videos available')+' · Log each viewing in your Study Tracker.';
-  const link=document.createElement('a');link.className='btn';link.href='videos.html?topic='+topic;link.textContent='Watch Video →';
+  const link=document.createElement('a');link.className='btn';link.href='videos.html?topic='+topic+'&catalogue=2';link.textContent='Watch Video →';
   card.append(heading,description,info,link);
   grid.insertBefore(card,grid.children[1]||null);
   grid.classList.add('with-video');
