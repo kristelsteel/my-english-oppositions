@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Overview · My English Exam Prep</title>
+<link rel="stylesheet" href="daily.css">
+<style>
+header{border-radius:0 0 26px 26px}.video-shell{max-width:950px;margin:auto;padding:18px}.video-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}.player{width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#25182d;display:grid;place-items:center;position:relative}.player iframe{width:100%;height:100%;border:0;display:block}.player-placeholder{color:white;display:grid;justify-items:center;gap:14px;padding:20px;text-align:center}.play-icon{font-size:38px;line-height:1}.player-placeholder button{background:#fff;color:#54336a;font-size:16px}.player-placeholder button:hover{background:#f0e2f5}.video-card{display:flex;align-items:center;gap:12px;padding:13px;border:1px solid #e8d9eb;border-radius:12px;background:#fff;margin:8px 0}.video-card[aria-pressed=true]{border:2px solid #86519c;background:#f7effa}.video-card span{flex:1;text-align:left}.video-card small{display:block;color:#75677d;font-weight:400}.video-card button,.video-card{color:#382c46}.video-card{width:100%;cursor:pointer;font:inherit}.video-card:hover{background:#f4e8f7}.log-panel{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px}.log-panel input{max-width:200px}.view-count{font-size:26px;font-weight:800;color:#71418e}.notice{padding:10px 12px;border-radius:10px;background:#f4e8f7;font-size:14px}.recorded{background:#edf7ef;color:#367451}.record-error{background:#f9e1e3;color:#963c47}.video-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}.video-actions a{font-weight:700;color:#71418e}.video-actions .tasklink{color:white}.muted{line-height:1.55}.video-page-notice:empty{display:none}@media(max-width:550px){.video-shell{padding:12px}.log-panel{grid-template-columns:1fr}.log-panel input{max-width:none}.player-placeholder{gap:7px}.play-icon{font-size:28px}.player-placeholder p{font-size:12px}.player-placeholder button{font-size:14px}}
+</style>
+<script defer src="daily-topics.js?v=topic8-1"></script><script defer src="video-data.js?v=1"></script><script defer src="videos.js?v=1"></script></head>
+<body><header id="videoHeader"><div class="wrap"><a class="back" id="backLink" href="index.html">← My English Exam Prep</a><div class="eyebrow" id="videoTopic">VIDEO OVERVIEW</div><h1>Video Overview</h1><p id="topicTitle">Watch the topic explanation.</p></div></header>
+<main class="video-shell">
+<section class="panel" id="missing" hidden><h2>No video available yet</h2><p>Choose another topic or return to your study plan.</p><a class="tasklink" href="index.html">All topics →</a></section>
+<div id="videoContent" hidden>
+<section class="panel"><div class="video-top"><div><h2 id="videoTitle"></h2><p class="muted" id="videoLabel"></p></div><span class="tag" id="videoNumber"></span></div>
+<div class="player" id="player"></div>
+<div class="video-actions"><a id="openYoutube" href="#" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a><a id="openContents" href="#">Read the topic →</a></div>
+<p class="muted">If the embedded player is unavailable, use Open on YouTube. When you finish watching, record your viewing below.</p>
+<div id="playlist" hidden><h3>Videos in this topic</h3><div id="playlistItems"></div></div></section>
+<section class="panel" aria-labelledby="trackerHeading"><div class="head"><div><h2 id="trackerHeading">Record your viewing</h2><p class="muted">One record for each completed viewing, including later replays. Nothing is logged automatically.</p></div><span class="tag" id="videoSync">Local progress</span></div>
+<div class="metrics"><div class="metric"><strong id="topicCount">0</strong><span>Topic video viewings</span></div><div class="metric"><strong id="videoCount">0</strong><span>This video</span></div><div class="metric"><strong id="lastWatched">—</strong><span>Last viewed</span></div></div>
+<p class="notice" id="plannedTask" hidden></p>
+<div class="log-panel"><div><label for="watchMinutes">Minutes watched (optional)</label><input id="watchMinutes" type="number" min="0" max="1440" placeholder="e.g. 8"></div><button id="markWatched" type="button">✓ Mark as watched</button></div>
+<p id="watchStatus" class="video-page-notice notice" role="status" aria-live="polite"></p><div class="video-actions"><a class="tasklink" href="daily.html#tracker">My Study Tracker →</a><button type="button" class="secondary" id="syncVideo">Sync now</button></div></section>
+</div></main></body></html>
